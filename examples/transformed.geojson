@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "transformed",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32631" } },
+"features": [
+{ "type": "Feature", "properties": { "Point_ID": "P001", "Description": "Point A" }, "geometry": { "type": "Point", "coordinates": [ 599300.324991548783146, 829124.535675227991305 ] } },
+{ "type": "Feature", "properties": { "Point_ID": "P002", "Description": "Point B" }, "geometry": { "type": "Point", "coordinates": [ 610309.371849372633733, 840204.976429375470616 ] } },
+{ "type": "Feature", "properties": { "Point_ID": "P003", "Description": "Point C" }, "geometry": { "type": "Point", "coordinates": [ 621313.303717988543212, 851288.668992652790621 ] } }
+]
+}
